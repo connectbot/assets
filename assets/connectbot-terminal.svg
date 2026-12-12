@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+  <title>ConnectBot terminal</title>
+  <rect x="21" y="74" width="470" height="364" rx="33" fill="#80d8ff"/>
+  <rect x="43" y="96" width="426" height="320" rx="11" fill="#607d8b"/>
+  <g transform="translate(242 256) scale(5.65) translate(-54 -49.95)">
+    <path d="M38.4 41.2 L47.1 49.95 38.4 58.7 M55.3 60.1H71"
+          stroke="white" stroke-width="6.8" stroke-linecap="square"
+          stroke-linejoin="miter" fill="none"/>
+  </g>
+</svg>

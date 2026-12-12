@@ -25,6 +25,6 @@ make -B all                           # Rebuild after font changes
 Edit [text/headlines.tsv](text/headlines.tsv) for the original banner.
 Use UTF-8 with one locale suffix and one headline per
 line, separated by a single tab. In the original banner, use a literal
-`\n` to force a line break when automatic wrapping splits a phrase.
+`\n` to split the subtitle into two lines. Both lines scale together.
 Review line breaks in the preview sheet after adding a language.
 Use `src/fonts.sh` for locale-specific font selection.

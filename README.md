@@ -18,6 +18,20 @@ make pq                               # Post-Quantum graphics and preview
 make -B all pq                        # Rebuild both sets after font changes
 ```
 
+## Terminal artwork
+
+Both banners use the [wide terminal](assets/connectbot-terminal.svg).
+The screen has a uniform cyan frame and an angular prompt. The Android
+launcher icon is maintained separately in the app repository.
+
+The PNG export is checked in so normal builds only need ImageMagick.
+After editing the SVG, refresh the export with Inkscape and rebuild both sets.
+
+```sh
+inkscape assets/connectbot-terminal.svg -o assets/connectbot-terminal.png
+make all pq
+```
+
 ## Original banner
 
 [Preview all graphics](output/preview.jpg) or open the

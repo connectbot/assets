@@ -1,4 +1,4 @@
-ASSETS := assets/connectbot-logo-512.png assets/connectbot-promo-bg.png
+ASSETS := assets/connectbot-terminal.png assets/connectbot-promo-bg.png
 LOCALES := $(shell cut -f1 text/headlines.tsv)
 OUTPUT := $(addprefix output/connectbot-promo.,$(addsuffix .png,$(LOCALES)))
 

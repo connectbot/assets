@@ -1,1 +1,0 @@
-Den första SSH-klient för Android.

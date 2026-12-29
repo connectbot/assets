@@ -14,7 +14,21 @@ Google Play locale. Each locale has three UTF-8 files, one for each field.
 | [full-description.txt](google-play/listings/en-US/full-description.txt) | 4,000 |
 
 Use [en-US](google-play/listings/en-US/) as the English source for translations.
-Changes here do not publish to Google Play.
+
+### Preview and publish
+
+The [Google Play listings workflow](.github/workflows/play-listings.yml)
+validates pull requests. Once configured, pushes to master preview changes
+across all managed locales. Only text is included. Removing a locale from
+Git leaves its existing Play listing intact.
+
+To submit, open **Actions → Google Play listings → Run workflow** on master.
+Leave **publish** unchecked for a preview. To request publication, check it
+and review the new run’s summary before approving the **play-listings**
+environment. Coordinate with app releases to avoid conflicting Play edits.
+
+See the [Google Cloud, Play Console and GitHub setup guide](https://github.com/connectbot/actions/blob/59aa2fd6197a5fa90dae25e3c80851b4155cdb74/play-listings/README.md)
+before enabling previews or updating the workflow pin.
 
 The main listing history starts with the archived v1.12.0 text. To see
 changes for a locale, run `git log -p -- google-play/listings/en-US/`

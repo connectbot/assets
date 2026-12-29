@@ -1,0 +1,32 @@
+name: Google Play listings
+on:
+  pull_request:
+    paths:
+      - 'google-play/listings/**'
+      - '.github/workflows/play-listings.yml'
+  push:
+    branches: [master]
+    paths:
+      - 'google-play/listings/**'
+      - '.github/workflows/play-listings.yml'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Request approval to submit the previewed text to Google Play
+        type: boolean
+        default: false
+
+permissions: {}
+
+jobs:
+  listings:
+    if: >-
+      github.event_name == 'pull_request' ||
+      (github.repository == 'connectbot/assets' && github.ref == 'refs/heads/master')
+    permissions:
+      contents: read
+      actions: read
+      id-token: write
+    uses: connectbot/actions/.github/workflows/play-listings.yml@59aa2fd6197a5fa90dae25e3c80851b4155cdb74
+    with:
+      publish: ${{ github.event_name == 'workflow_dispatch' && inputs.publish }}

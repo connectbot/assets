@@ -15,6 +15,7 @@ SSH-VERKTØY FOR SERVERNE DINE
 
 • Lagre forbindelser til servere du bruker regelmessig.
 • Autentiser med passord eller SSH-nøkler.
+• Logg på SSH-servere med en FIDO2-sikkerhetsnøkkel eller YubiKey PIV via USB eller NFC.
 • Velg SSH-algoritmer globalt eller per vert, og se tilkoblingsdetaljer
 • Opprett lokale og eksterne SSH-portvideresendinger for å få tilgang til nettverkstjenester gjennom SSH-forbindelsen.
 • Automatiser oppgaver etter innlogging.

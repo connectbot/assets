@@ -15,6 +15,7 @@ SSH-WERKZEUGE FÜR DEINE SERVER
 
 • Speichere Verbindungen zu häufig genutzten Servern.
 • Authentifiziere dich mit Passwörtern oder SSH-Schlüsseln.
+• Melde dich per USB oder NFC mit einem FIDO2-Sicherheitsschlüssel oder YubiKey PIV an SSH-Servern an.
 • SSH-Algorithmen global oder pro Host wählen und Verbindungsdetails ansehen
 • Erstelle lokale und entfernte SSH-Portweiterleitungen, um über deine SSH-Verbindung auf Netzwerkdienste zuzugreifen.
 • Automatisiere Aufgaben nach der Anmeldung.

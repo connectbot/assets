@@ -15,6 +15,7 @@ SSH TRESNAK ZURE ZERBITZARIETARAKO
 
 • Gorde maiz erabiltzen dituzun zerbitzarien konexioak.
 • Autentifikatu pasahitzekin edo SSH gakoekin.
+• Hasi saioa SSH zerbitzarietan FIDO2 segurtasun-gako batekin edo YubiKey PIV erabiliz, USB edo NFC bidez.
 • Aukeratu SSH algoritmoak ostalari guztietarako edo banaka, eta ikusi konexioaren xehetasunak
 • Sortu tokiko eta urruneko SSH ataka-birbidaltzeak sareko zerbitzuak SSH konexioaren bidez atzitzeko.
 • Automatizatu zereginak saioa hasi ondoren.

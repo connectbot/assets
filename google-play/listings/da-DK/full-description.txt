@@ -15,6 +15,7 @@ SSH-VÆRKTØJER TIL DINE SERVERE
 
 • Gem forbindelser til servere, du bruger regelmæssigt.
 • Godkend med adgangskoder eller SSH-nøgler.
+• Log ind på SSH-servere med en FIDO2-sikkerhedsnøgle eller YubiKey PIV via USB eller NFC.
 • Vælg SSH-algoritmer globalt eller pr. vært, og se forbindelsesdetaljer
 • Opret lokal og ekstern SSH-portvideresendelse for at få adgang til netværkstjenester via din SSH-forbindelse.
 • Automatiser opgaver efter login.

@@ -15,6 +15,7 @@ SUNUCULARINIZ İÇİN SSH ARAÇLARI
 
 • Düzenli kullandığınız sunucuların bağlantılarını kaydedin.
 • Parola veya SSH anahtarıyla kimlik doğrulayın.
+• USB veya NFC üzerinden FIDO2 güvenlik anahtarı ya da YubiKey PIV ile SSH sunucularında oturum açın.
 • SSH algoritmalarını genel veya sunucu bazında seçin ve bağlantı ayrıntılarını görün
 • Ağ hizmetlerine SSH bağlantınız üzerinden erişmek için yerel ve uzak SSH bağlantı noktası yönlendirmeleri oluşturun.
 • Oturum açtıktan sonraki görevleri otomatikleştirin.

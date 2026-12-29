@@ -15,6 +15,7 @@ SSH-ESZKÖZÖK A SZERVEREIDHEZ
 
 • Mentsd el a rendszeresen használt szerverek kapcsolatait.
 • Hitelesíts jelszóval vagy SSH-kulccsal.
+• Jelentkezz be SSH-kiszolgálókra FIDO2 biztonsági kulccsal vagy YubiKey PIV használatával, USB-n vagy NFC-n keresztül.
 • Válassz SSH-algoritmusokat globálisan vagy gépenként, és nézd meg a kapcsolat részleteit
 • Hozz létre helyi és távoli SSH-porttovábbításokat, hogy az SSH-kapcsolaton át elérd a hálózati szolgáltatásokat.
 • Automatizálj feladatokat bejelentkezés után.

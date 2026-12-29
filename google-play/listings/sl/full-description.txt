@@ -15,6 +15,7 @@ ORODJA SSH ZA VAŠE STREŽNIKE
 
 • Shranite povezave do redno uporabljanih strežnikov.
 • Overite se z gesli ali ključi SSH.
+• Prijavite se v strežnike SSH z varnostnim ključem FIDO2 ali s ključem YubiKey PIV prek USB ali NFC.
 • Izberite algoritme SSH za vse gostitelje ali posameznega in si oglejte podrobnosti povezave
 • Ustvarite lokalna in oddaljena posredovanja vrat SSH za dostop do omrežnih storitev prek povezave SSH.
 • Avtomatizirajte opravila po prijavi.

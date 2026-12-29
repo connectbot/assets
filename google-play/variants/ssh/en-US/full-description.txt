@@ -1,0 +1,16 @@
+Connect to your Linux server, Raspberry Pi, or remote development machine from Android. ConnectBot is an open-source SSH client with multiple terminal sessions, SSH key authentication, and secure port forwarding.
+
+Use Mosh to keep working through temporary network interruptions and changes between Wi-Fi and mobile data. Mosh requires mosh-server on the remote machine.
+
+FEATURES
+
+• Open and switch between multiple SSH and Mosh sessions.
+• Authenticate using passwords or SSH keys.
+• Sign in to SSH servers with a FIDO2 security key or YubiKey PIV over USB or NFC.
+• Create local and remote SSH port forwards.
+• Copy commands and terminal output, including scrollback, between apps.
+• Customize your terminal with profiles.
+
+GETTING STARTED
+
+You’ll need a reachable server with SSH enabled, its address, and a username plus a password or SSH key.

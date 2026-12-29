@@ -27,7 +27,7 @@ Leave **publish** unchecked for a preview. To request publication, check it
 and review the new run’s summary before approving the **play-listings**
 environment. Coordinate with app releases to avoid conflicting Play edits.
 
-See the [Google Cloud, Play Console and GitHub setup guide](https://github.com/connectbot/actions/blob/59aa2fd6197a5fa90dae25e3c80851b4155cdb74/play-listings/README.md)
+See the [Google Cloud, Play Console and GitHub setup guide](https://github.com/connectbot/actions/blob/900073d109e73011ecf514cedae9bc3f16603c38/play-listings/README.md)
 before enabling previews or updating the workflow pin.
 
 The main listing history starts with the archived v1.12.0 text. To see

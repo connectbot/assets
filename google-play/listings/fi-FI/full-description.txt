@@ -1,0 +1,28 @@
+Ota etäpääte mukaasi. ConnectBotilla voit käyttää Linux-palvelimia, Raspberry Pi -laitteita ja etäkehityskoneita Androidista SSH:n tai Moshin kautta.
+
+Yhteensopivilla laitteilla ja palvelimilla ConnectBot tukee SSH:n kvanttiturvallista hybridisalausta, jossa käytetään ML-KEM-768/X25519- tai SNTRUP761/X25519-avaintenvaihtoa ja ML-DSA-44/Ed25519-palvelin- ja käyttäjäavaimia.
+
+Tarkista palveluita, suorita komentoja tai käytä palvelimen komentorivityökaluja kaikkialla, missä sinulla on yhteys. Pidä useita pääteistuntoja auki ja vaihda niiden välillä työn aikana.
+
+MOBIILIKÄYTTÖÖN
+
+• Jatka työskentelyä Moshilla tilapäisten verkkokatkosten ja Wi-Fin ja mobiilidatan välisten vaihtojen aikana. Etäkoneessa on oltava mosh-server.
+• Kopioi komentoja ja päätteen tulostetta, myös vierityshistoriasta, ConnectBotin ja muiden sovellusten välillä.
+• Käytä päätteen omia ohjaimia pikanäppäimille.
+• Mukauta päätettä profiileilla.
+
+SSH-TYÖKALUT PALVELIMILLESI
+
+• Tallenna yhteydet säännöllisesti käyttämiisi palvelimiin.
+• Todenna salasanalla tai SSH-avaimella.
+• Valitse SSH-algoritmit yleisesti tai isäntäkohtaisesti ja katso yhteystiedot
+• Luo paikallisia ja etäpään SSH-porttiohjauksia verkkopalvelujen käyttämiseen SSH-yhteyden kautta.
+• Automatisoi tehtäviä kirjautumisen jälkeen.
+
+AVOIN LÄHDEKOODI
+
+ConnectBot on avoimen lähdekoodin Android-sovellus, jota kehitetään yhteisön avulla. Tutustu lähdekoodiin, etsi apua tai osallistu osoitteessa connectbot.org.
+
+ALOITTAMINEN
+
+Tarvitset saavutettavan palvelimen, jossa SSH on käytössä, sen osoitteen sekä käyttäjätunnuksen ja salasanan tai SSH-avaimen. Lisää yhteys ConnectBotissa, varmista palvelimen isäntäavain ja kirjaudu sisään avataksesi päätteen.

@@ -1,0 +1,1 @@
+Érd el szervereidet útközben nyílt forrású SSH- és Mosh-terminállal.

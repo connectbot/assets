@@ -1,0 +1,28 @@
+Vidd magaddal a távoli terminálodat. A ConnectBot segítségével Androidról érheted el Linux-szervereidet, Raspberry Pi eszközeidet és távoli fejlesztőgépeidet SSH vagy Mosh használatával.
+
+A kompatibilis eszközökön és szervereken a ConnectBot hibrid posztkvantum SSH-t támogat ML-KEM-768/X25519 vagy SNTRUP761/X25519 kulcscserével és ML-DSA-44/Ed25519 kiszolgálói és felhasználói kulcsokkal.
+
+Ellenőrizz szolgáltatásokat, futtass parancsokat és használd a szerver parancssori eszközeit bárhol, ahol van kapcsolatod. Tarts nyitva több terminálmunkamenetet, és válts közöttük munka közben.
+
+MOBILHASZNÁLATRA TERVEZVE
+
+• A Mosh segítségével ideiglenes hálózati kimaradások, illetve Wi-Fi és mobiladat közötti váltás esetén is folytathatod a munkát. A távoli gépen mosh-server szükséges.
+• Másolj parancsokat és terminálkimenetet, a visszagörgethető előzményeket is beleértve, a ConnectBot és más alkalmazások között.
+• Használd a terminál külön vezérlőit a billentyűparancsokhoz.
+• Szabd testre a terminált profilokkal.
+
+SSH-ESZKÖZÖK A SZERVEREIDHEZ
+
+• Mentsd el a rendszeresen használt szerverek kapcsolatait.
+• Hitelesíts jelszóval vagy SSH-kulccsal.
+• Válassz SSH-algoritmusokat globálisan vagy gépenként, és nézd meg a kapcsolat részleteit
+• Hozz létre helyi és távoli SSH-porttovábbításokat, hogy az SSH-kapcsolaton át elérd a hálózati szolgáltatásokat.
+• Automatizálj feladatokat bejelentkezés után.
+
+NYÍLT FORRÁSKÓD
+
+A ConnectBot közösségi hozzájárulásokkal fejlesztett, nyílt forrású Android-alkalmazás. A connectbot.org oldalon megnézheted a forráskódot, segítséget találhatsz vagy hozzájárulhatsz a fejlesztéshez.
+
+ELSŐ LÉPÉSEK
+
+Szükséged lesz egy elérhető, SSH-t engedélyező szerverre, annak címére, valamint felhasználónévre és jelszóra vagy SSH-kulcsra. Adj hozzá kapcsolatot a ConnectBotban, ellenőrizd a szerver gazdagépkulcsát, és jelentkezz be a terminál megnyitásához.

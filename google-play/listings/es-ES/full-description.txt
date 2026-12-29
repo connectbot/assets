@@ -1,0 +1,28 @@
+Lleva tu terminal remoto contigo. ConnectBot te permite acceder desde Android a tus servidores Linux, Raspberry Pi y equipos de desarrollo remotos mediante SSH o Mosh.
+
+En dispositivos y servidores compatibles, ConnectBot admite criptografía híbrida poscuántica para SSH con intercambio de claves ML-KEM-768/X25519 o SNTRUP761/X25519 y claves ML-DSA-44/Ed25519 de servidor y de usuario.
+
+Comprueba servicios, ejecuta comandos o usa las herramientas de línea de comandos del servidor donde tengas conexión. Mantén varias sesiones de terminal abiertas y cambia entre ellas mientras trabajas.
+
+DISEÑADO PARA USO MÓVIL
+
+• Sigue trabajando con Mosh durante interrupciones temporales de la red y cambios entre Wi-Fi y datos móviles. Mosh requiere mosh-server en el equipo remoto.
+• Copia comandos y la salida del terminal, incluido el historial de desplazamiento, entre ConnectBot y otras aplicaciones.
+• Usa controles dedicados del terminal para los atajos de teclado.
+• Personaliza tu terminal con perfiles.
+
+HERRAMIENTAS SSH PARA TUS SERVIDORES
+
+• Guarda conexiones a los servidores que usas habitualmente.
+• Autentícate con contraseñas o claves SSH.
+• Elige algoritmos SSH globales o por servidor y consulta los detalles de conexión
+• Crea reenvíos de puertos SSH locales y remotos para acceder a servicios de red mediante tu conexión SSH.
+• Automatiza tareas después de iniciar sesión.
+
+CÓDIGO ABIERTO
+
+ConnectBot es una aplicación Android de código abierto desarrollada con aportaciones de la comunidad. Explora el código fuente, encuentra ayuda o contribuye en connectbot.org.
+
+PRIMEROS PASOS
+
+Necesitas un servidor accesible con SSH habilitado, su dirección y un nombre de usuario con contraseña o clave SSH. Añade una conexión en ConnectBot, verifica la clave de host del servidor e inicia sesión para abrir tu terminal.

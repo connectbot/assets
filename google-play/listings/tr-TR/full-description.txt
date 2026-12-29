@@ -1,0 +1,28 @@
+Uzak terminalinizi yanınızda taşıyın. ConnectBot, Android üzerinden SSH veya Mosh kullanarak Linux sunucularınıza, Raspberry Pi cihazlarınıza ve uzak geliştirme makinelerinize erişmenizi sağlar.
+
+Uyumlu cihaz ve sunucularda ConnectBot, ML-KEM-768/X25519 veya SNTRUP761/X25519 anahtar değişimi ve ML-DSA-44/Ed25519 sunucu ve kullanıcı anahtarlarıyla hibrit kuantum sonrası SSH şifrelemesini destekler.
+
+Bağlantınızın olduğu her yerde hizmetleri kontrol edin, komut çalıştırın veya sunucunuzun komut satırı araçlarını kullanın. Birden fazla terminal oturumunu açık tutun ve çalışırken aralarında geçiş yapın.
+
+MOBİL KULLANIM İÇİN
+
+• Geçici ağ kesintilerinde ve Wi-Fi ile mobil veri arasındaki geçişlerde Mosh ile çalışmaya devam edin. Uzak makinede mosh-server bulunmalıdır.
+• Kaydırma geçmişi dahil terminal çıktısını ve komutları ConnectBot ile diğer uygulamalar arasında kopyalayın.
+• Klavye kısayolları için terminale özel kontrolleri kullanın.
+• Terminalinizi profillerle özelleştirin.
+
+SUNUCULARINIZ İÇİN SSH ARAÇLARI
+
+• Düzenli kullandığınız sunucuların bağlantılarını kaydedin.
+• Parola veya SSH anahtarıyla kimlik doğrulayın.
+• SSH algoritmalarını genel veya sunucu bazında seçin ve bağlantı ayrıntılarını görün
+• Ağ hizmetlerine SSH bağlantınız üzerinden erişmek için yerel ve uzak SSH bağlantı noktası yönlendirmeleri oluşturun.
+• Oturum açtıktan sonraki görevleri otomatikleştirin.
+
+AÇIK KAYNAK
+
+ConnectBot, topluluğun katkılarıyla geliştirilen açık kaynaklı bir Android uygulamasıdır. connectbot.org adresinde kaynak kodunu inceleyin, yardım bulun veya katkıda bulunun.
+
+BAŞLARKEN
+
+SSH etkin, erişilebilir bir sunucuya, sunucunun adresine ve parola veya SSH anahtarıyla birlikte bir kullanıcı adına ihtiyacınız vardır. ConnectBot'ta bir bağlantı ekleyin, sunucunun ana makine anahtarını doğrulayın ve terminali açmak için oturum açın.

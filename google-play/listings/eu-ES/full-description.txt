@@ -1,0 +1,28 @@
+Eraman urruneko terminala zurekin. ConnectBot-ek Androidetik Linux zerbitzariak, Raspberry Pi gailuak eta urruneko garapen-makinak atzitzeko aukera ematen dizu, SSH edo Mosh erabiliz.
+
+Gailu eta zerbitzari bateragarrietan, ConnectBot-ek SSHrako kriptografia postkuantiko hibridoa onartzen du, ML-KEM-768/X25519 edo SNTRUP761/X25519 gako-trukearekin eta ML-DSA-44/Ed25519 ostalari- eta erabiltzaile-gakoekin.
+
+Egiaztatu zerbitzuak, exekutatu komandoak edo erabili zerbitzariko komando-lerroko tresnak konexioa duzun edonon. Mantendu hainbat terminal-saio irekita eta aldatu batetik bestera lanean ari zarela.
+
+MUGIKORREAN ERABILTZEKO
+
+• Jarraitu lanean Mosh-ekin sareko aldi baterako etenetan eta Wi-Fi eta datu mugikorren arteko aldaketetan. Urruneko makinak mosh-server behar du.
+• Kopiatu komandoak eta terminalaren irteera, aurreko irteeraren historia barne, ConnectBot eta beste aplikazioen artean.
+• Erabili terminalaren kontrol bereziak teklatuko lasterbideetarako.
+• Pertsonalizatu terminala profilekin.
+
+SSH TRESNAK ZURE ZERBITZARIETARAKO
+
+• Gorde maiz erabiltzen dituzun zerbitzarien konexioak.
+• Autentifikatu pasahitzekin edo SSH gakoekin.
+• Aukeratu SSH algoritmoak ostalari guztietarako edo banaka, eta ikusi konexioaren xehetasunak
+• Sortu tokiko eta urruneko SSH ataka-birbidaltzeak sareko zerbitzuak SSH konexioaren bidez atzitzeko.
+• Automatizatu zereginak saioa hasi ondoren.
+
+KODE IREKIA
+
+ConnectBot komunitatearen ekarpenekin garatutako kode irekiko Android aplikazioa da. Ikusi iturburu-kodea, aurkitu laguntza edo egin ekarpenak connectbot.org webgunean.
+
+HASTEKO
+
+SSH gaituta duen zerbitzari irisgarri bat, haren helbidea eta erabiltzaile-izen bat beharko dituzu, pasahitzarekin edo SSH gakoarekin batera. Gehitu konexioa ConnectBot-en, egiaztatu zerbitzariaren ostalari-gakoa eta hasi saioa terminala irekitzeko.

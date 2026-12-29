@@ -1,0 +1,28 @@
+Ia terminalul la distanță cu tine. ConnectBot îți permite să accesezi servere Linux, Raspberry Pi și calculatoare de dezvoltare la distanță de pe Android, prin SSH sau Mosh.
+
+Pe dispozitivele și serverele compatibile, ConnectBot acceptă criptografie hibridă post-cuantică pentru SSH cu schimb de chei ML-KEM-768/X25519 sau SNTRUP761/X25519 și chei ML-DSA-44/Ed25519 pentru gazdă și utilizator.
+
+Verifică servicii, rulează comenzi sau folosește instrumentele în linie de comandă ale serverului oriunde ai conexiune. Păstrează mai multe sesiuni de terminal deschise și comută între ele în timp ce lucrezi.
+
+PENTRU UTILIZARE MOBILĂ
+
+• Continuă lucrul cu Mosh în timpul întreruperilor temporare ale rețelei și al trecerilor între Wi-Fi și date mobile. Calculatorul la distanță trebuie să aibă mosh-server.
+• Copiază comenzi și ieșirea terminalului, inclusiv istoricul de derulare, între ConnectBot și alte aplicații.
+• Folosește comenzile dedicate ale terminalului pentru scurtături de tastatură.
+• Personalizează terminalul cu profiluri.
+
+INSTRUMENTE SSH PENTRU SERVERELE TALE
+
+• Salvează conexiunile la serverele folosite regulat.
+• Autentifică-te cu parole sau chei SSH.
+• Alege algoritmi SSH globali sau pentru fiecare gazdă și vezi detaliile conexiunii
+• Creează redirecționări de porturi SSH locale și la distanță pentru a accesa servicii de rețea prin conexiunea SSH.
+• Automatizează sarcini după autentificare.
+
+SURSĂ DESCHISĂ
+
+ConnectBot este o aplicație Android cu sursă deschisă, dezvoltată cu contribuțiile comunității. Explorează codul sursă, găsește ajutor sau contribuie pe connectbot.org.
+
+PRIMII PAȘI
+
+Ai nevoie de un server accesibil cu SSH activat, adresa lui și un nume de utilizator cu parolă sau cheie SSH. Adaugă o conexiune în ConnectBot, verifică cheia gazdei serverului și autentifică-te pentru a deschide terminalul.

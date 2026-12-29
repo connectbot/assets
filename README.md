@@ -14,8 +14,7 @@ Google Play locale. Each locale has three UTF-8 files, one for each field.
 | [full-description.txt](google-play/listings/en-US/full-description.txt) | 4,000 |
 
 Use [en-US](google-play/listings/en-US/) as the English source for translations.
-The [SSH-focused English variant](google-play/variants/ssh/en-US/) is separate
-from the main listing. Changes here do not publish to Google Play.
+Changes here do not publish to Google Play.
 
 The main listing history starts with the archived v1.12.0 text. To see
 changes for a locale, run `git log -p -- google-play/listings/en-US/`

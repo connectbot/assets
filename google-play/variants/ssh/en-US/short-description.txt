@@ -1,1 +1,0 @@
-Open-source SSH and Mosh terminal for Linux servers, Raspberry Pi, and tunnels.

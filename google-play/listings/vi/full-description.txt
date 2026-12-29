@@ -15,6 +15,7 @@ CÔNG CỤ SSH CHO MÁY CHỦ
 
 • Lưu kết nối đến các máy chủ thường dùng.
 • Xác thực bằng mật khẩu hoặc khóa SSH.
+• Đăng nhập vào máy chủ SSH bằng khóa bảo mật FIDO2 hoặc YubiKey PIV qua USB hoặc NFC.
 • Chọn thuật toán SSH chung hoặc theo từng máy chủ và xem chi tiết kết nối
 • Tạo chuyển tiếp cổng SSH cục bộ và từ xa để truy cập dịch vụ mạng qua kết nối SSH.
 • Tự động hóa tác vụ sau khi đăng nhập.

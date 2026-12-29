@@ -15,6 +15,7 @@ DES OUTILS SSH POUR VOS SERVEURS
 
 • Enregistrez les connexions aux serveurs que vous utilisez régulièrement.
 • Authentifiez-vous avec un mot de passe ou une clé SSH.
+• Connectez-vous aux serveurs SSH avec une clé de sécurité FIDO2 ou YubiKey PIV via USB ou NFC.
 • Choisissez les algorithmes SSH globalement ou par hôte et consultez les détails de connexion
 • Créez des redirections de ports SSH locales et distantes pour accéder aux services réseau via votre connexion SSH.
 • Automatisez des tâches après la connexion.

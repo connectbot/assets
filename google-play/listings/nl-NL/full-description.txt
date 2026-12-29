@@ -15,6 +15,7 @@ SSH-TOOLS VOOR JE SERVERS
 
 • Bewaar verbindingen met servers die je regelmatig gebruikt.
 • Meld je aan met wachtwoorden of SSH-sleutels.
+• Meld je via USB of NFC aan bij SSH-servers met een FIDO2-beveiligingssleutel of YubiKey PIV.
 • Kies SSH-algoritmen globaal of per host en bekijk verbindingsdetails
 • Maak lokale en externe SSH-poortdoorsturingen om netwerkdiensten via je SSH-verbinding te bereiken.
 • Automatiseer taken na het aanmelden.

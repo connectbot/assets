@@ -15,6 +15,7 @@ SSH-VERKTYG FÖR DINA SERVRAR
 
 • Spara anslutningar till servrar du använder regelbundet.
 • Autentisera med lösenord eller SSH-nycklar.
+• Logga in på SSH-servrar med en FIDO2-säkerhetsnyckel eller YubiKey PIV via USB eller NFC.
 • Välj SSH-algoritmer globalt eller per värd och visa anslutningsdetaljer
 • Skapa lokala och fjärrbaserade SSH-portvidarebefordringar för att nå nätverkstjänster via SSH-anslutningen.
 • Automatisera uppgifter efter inloggning.

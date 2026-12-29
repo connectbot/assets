@@ -15,6 +15,7 @@ INSTRUMENTE SSH PENTRU SERVERELE TALE
 
 • Salvează conexiunile la serverele folosite regulat.
 • Autentifică-te cu parole sau chei SSH.
+• Conectează-te la servere SSH cu o cheie de securitate FIDO2 sau cu YubiKey PIV prin USB sau NFC.
 • Alege algoritmi SSH globali sau pentru fiecare gazdă și vezi detaliile conexiunii
 • Creează redirecționări de porturi SSH locale și la distanță pentru a accesa servicii de rețea prin conexiunea SSH.
 • Automatizează sarcini după autentificare.

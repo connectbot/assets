@@ -15,6 +15,7 @@ STRUMENTI SSH PER I TUOI SERVER
 
 • Salva le connessioni ai server che usi regolarmente.
 • Autenticati con password o chiavi SSH.
+• Accedi ai server SSH con una chiave di sicurezza FIDO2 o YubiKey PIV tramite USB o NFC.
 • Scegli gli algoritmi SSH a livello globale o per host e visualizza i dettagli della connessione
 • Crea inoltri di porte SSH locali e remoti per accedere ai servizi di rete tramite la connessione SSH.
 • Automatizza le attività dopo l’accesso.

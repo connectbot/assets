@@ -15,6 +15,7 @@ FERRAMENTAS SSH PARA OS SEUS SERVIDORES
 
 • Guarde ligações aos servidores que utiliza regularmente.
 • Autentique-se com palavras-passe ou chaves SSH.
+• Inicie sessão em servidores SSH com uma chave de segurança FIDO2 ou YubiKey PIV por USB ou NFC.
 • Escolha algoritmos SSH globais ou por anfitrião e veja detalhes da ligação
 • Crie reencaminhamentos de portas SSH locais e remotos para aceder a serviços de rede através da ligação SSH.
 • Automatize tarefas após iniciar sessão.

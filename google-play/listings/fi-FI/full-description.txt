@@ -15,6 +15,7 @@ SSH-TYÖKALUT PALVELIMILLESI
 
 • Tallenna yhteydet säännöllisesti käyttämiisi palvelimiin.
 • Todenna salasanalla tai SSH-avaimella.
+• Kirjaudu SSH-palvelimille FIDO2-suojausavaimella tai YubiKey PIV:llä USB- tai NFC-yhteyden kautta.
 • Valitse SSH-algoritmit yleisesti tai isäntäkohtaisesti ja katso yhteystiedot
 • Luo paikallisia ja etäpään SSH-porttiohjauksia verkkopalvelujen käyttämiseen SSH-yhteyden kautta.
 • Automatisoi tehtäviä kirjautumisen jälkeen.

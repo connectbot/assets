@@ -15,6 +15,7 @@ NARZĘDZIA SSH DO TWOICH SERWERÓW
 
 • Zapisuj połączenia z regularnie używanymi serwerami.
 • Uwierzytelniaj się hasłami lub kluczami SSH.
+• Loguj się do serwerów SSH za pomocą klucza bezpieczeństwa FIDO2 lub YubiKey PIV przez USB lub NFC.
 • Wybieraj algorytmy SSH globalnie lub dla hosta i sprawdzaj szczegóły połączenia
 • Twórz lokalne i zdalne przekierowania portów SSH, aby korzystać z usług sieciowych przez połączenie SSH.
 • Automatyzuj zadania po zalogowaniu.

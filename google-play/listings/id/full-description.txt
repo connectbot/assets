@@ -15,6 +15,7 @@ ALAT SSH UNTUK SERVER ANDA
 
 • Simpan koneksi ke server yang sering Anda gunakan.
 • Autentikasi dengan kata sandi atau kunci SSH.
+• Masuk ke server SSH dengan kunci keamanan FIDO2 atau YubiKey PIV melalui USB atau NFC.
 • Pilih algoritme SSH secara global atau per host dan lihat detail koneksi
 • Buat penerusan porta SSH lokal dan jarak jauh untuk mengakses layanan jaringan melalui koneksi SSH.
 • Otomatiskan tugas setelah login.

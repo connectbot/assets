@@ -15,6 +15,7 @@ SSH NÁSTROJE PRE VAŠE SERVERY
 
 • Ukladajte pripojenia k pravidelne používaným serverom.
 • Overujte sa heslami alebo SSH kľúčmi.
+• Prihláste sa na servery SSH pomocou bezpečnostného kľúča FIDO2 alebo YubiKey PIV cez USB alebo NFC.
 • Vyberte algoritmy SSH globálne alebo pre jednotlivých hostiteľov a zobrazte údaje o pripojení
 • Vytvárajte miestne a vzdialené presmerovania SSH portov na prístup k sieťovým službám cez SSH pripojenie.
 • Automatizujte úlohy po prihlásení.

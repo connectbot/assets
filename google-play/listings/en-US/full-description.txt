@@ -15,6 +15,7 @@ SSH TOOLS FOR YOUR SERVERS
 
 • Save connections for the servers you use regularly.
 • Authenticate using passwords or SSH keys.
+• Sign in to SSH servers with a FIDO2 security key or YubiKey PIV over USB or NFC.
 • Check the algorithms protecting your connection and choose cryptographic policies globally or for individual servers.
 • Create local and remote SSH port forwards to access network services through your SSH connection.
 • Automate tasks after logging in.

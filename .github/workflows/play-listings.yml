@@ -5,7 +5,7 @@ on:
       - 'google-play/listings/**'
       - '.github/workflows/play-listings.yml'
   push:
-    branches: [master]
+    branches: [main]
     paths:
       - 'google-play/listings/**'
       - '.github/workflows/play-listings.yml'
@@ -22,11 +22,11 @@ jobs:
   listings:
     if: >-
       github.event_name == 'pull_request' ||
-      (github.repository == 'connectbot/assets' && github.ref == 'refs/heads/master')
+      (github.repository == 'connectbot/assets' && github.ref == 'refs/heads/main')
     permissions:
       contents: read
       actions: read
       id-token: write
-    uses: connectbot/actions/.github/workflows/play-listings.yml@900073d109e73011ecf514cedae9bc3f16603c38
+    uses: connectbot/actions/.github/workflows/play-listings.yml@fac1fbe8599dd2460151a6dcbac2160fbdd2e84e
     with:
       publish: ${{ github.event_name == 'workflow_dispatch' && inputs.publish }}

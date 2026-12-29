@@ -1,6 +1,25 @@
 # ConnectBot Assets
 
-Google Play feature graphics for ConnectBot.
+Google Play listings and feature graphics for ConnectBot.
+
+## Google Play listings
+
+Edit the [main listing](google-play/listings/) in the directory for the
+Google Play locale. Each locale has three UTF-8 files, one for each field.
+
+| File | Character limit |
+| --- | ---: |
+| [title.txt](google-play/listings/en-US/title.txt) | 30 |
+| [short-description.txt](google-play/listings/en-US/short-description.txt) | 80 |
+| [full-description.txt](google-play/listings/en-US/full-description.txt) | 4,000 |
+
+Use [en-US](google-play/listings/en-US/) as the English source for translations.
+The [SSH-focused English variant](google-play/variants/ssh/en-US/) is separate
+from the main listing. Changes here do not publish to Google Play.
+
+The main listing history starts with the archived v1.12.0 text. To see
+changes for a locale, run `git log -p -- google-play/listings/en-US/`
+with its locale code.
 
 ## Build the graphics
 

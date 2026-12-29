@@ -1,0 +1,1 @@
+Atzitu zure zerbitzariak edonon, kode irekiko SSH eta Mosh terminal batekin.

@@ -1,0 +1,1 @@
+Dostopajte do strežnikov na poti z odprtokodnim terminalom SSH in Mosh.

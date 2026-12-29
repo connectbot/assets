@@ -1,0 +1,28 @@
+Neem je externe terminal mee. Met ConnectBot krijg je vanuit Android via SSH of Mosh toegang tot Linux-servers, Raspberry Pi en externe ontwikkelmachines.
+
+Op compatibele apparaten en servers ondersteunt ConnectBot hybride postkwantumcryptografie voor SSH met ML-KEM-768/X25519- of SNTRUP761/X25519-sleuteluitwisseling en ML-DSA-44/Ed25519-sleutels voor hosts en gebruikers.
+
+Controleer diensten, voer opdrachten uit en gebruik de opdrachtregeltools van je server waar je verbinding hebt. Houd meerdere terminalsessies open en schakel ertussen tijdens het werken.
+
+VOOR MOBIEL GEBRUIK
+
+• Werk met Mosh verder bij tijdelijke netwerkonderbrekingen en wisselingen tussen wifi en mobiele data. De externe machine moet mosh-server hebben.
+• Kopieer opdrachten en terminaluitvoer, inclusief de terugscrollgeschiedenis, tussen ConnectBot en andere apps.
+• Gebruik speciale terminalbediening voor sneltoetsen.
+• Pas je terminal aan met profielen.
+
+SSH-TOOLS VOOR JE SERVERS
+
+• Bewaar verbindingen met servers die je regelmatig gebruikt.
+• Meld je aan met wachtwoorden of SSH-sleutels.
+• Kies SSH-algoritmen globaal of per host en bekijk verbindingsdetails
+• Maak lokale en externe SSH-poortdoorsturingen om netwerkdiensten via je SSH-verbinding te bereiken.
+• Automatiseer taken na het aanmelden.
+
+OPEN SOURCE
+
+ConnectBot is een opensource Android-app, ontwikkeld met bijdragen van de gemeenschap. Bekijk de broncode, vind hulp of draag bij op connectbot.org.
+
+AAN DE SLAG
+
+Je hebt een bereikbare server met SSH ingeschakeld nodig, het adres en een gebruikersnaam met een wachtwoord of SSH-sleutel. Voeg een verbinding toe in ConnectBot, controleer de hostsleutel van de server en meld je aan om je terminal te openen.

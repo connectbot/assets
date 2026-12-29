@@ -1,0 +1,28 @@
+Mang theo trình dòng lệnh từ xa của bạn. ConnectBot cho phép truy cập máy chủ Linux, Raspberry Pi và máy phát triển từ xa từ Android qua SSH hoặc Mosh.
+
+Trên thiết bị và máy chủ tương thích, ConnectBot hỗ trợ mật mã hậu lượng tử lai cho SSH với trao đổi khóa ML-KEM-768/X25519 hoặc SNTRUP761/X25519 và khóa ML-DSA-44/Ed25519 cho máy chủ và người dùng.
+
+Kiểm tra dịch vụ, chạy lệnh hoặc sử dụng công cụ dòng lệnh của máy chủ ở bất cứ đâu có kết nối. Mở nhiều phiên dòng lệnh và chuyển đổi giữa các phiên khi làm việc.
+
+DÀNH CHO THIẾT BỊ DI ĐỘNG
+
+• Tiếp tục làm việc với Mosh khi mạng tạm thời gián đoạn hoặc chuyển giữa Wi-Fi và dữ liệu di động. Máy từ xa cần có mosh-server.
+• Sao chép lệnh và đầu ra của trình dòng lệnh, kể cả lịch sử cuộn, giữa ConnectBot và các ứng dụng khác.
+• Sử dụng các nút điều khiển chuyên dụng để nhập phím tắt.
+• Tùy chỉnh trình dòng lệnh bằng hồ sơ cấu hình.
+
+CÔNG CỤ SSH CHO MÁY CHỦ
+
+• Lưu kết nối đến các máy chủ thường dùng.
+• Xác thực bằng mật khẩu hoặc khóa SSH.
+• Chọn thuật toán SSH chung hoặc theo từng máy chủ và xem chi tiết kết nối
+• Tạo chuyển tiếp cổng SSH cục bộ và từ xa để truy cập dịch vụ mạng qua kết nối SSH.
+• Tự động hóa tác vụ sau khi đăng nhập.
+
+MÃ NGUỒN MỞ
+
+ConnectBot là ứng dụng Android mã nguồn mở được phát triển với sự đóng góp của cộng đồng. Xem mã nguồn, tìm trợ giúp hoặc đóng góp tại connectbot.org.
+
+BẮT ĐẦU
+
+Bạn cần một máy chủ có thể truy cập với SSH được bật, địa chỉ máy chủ và tên người dùng cùng mật khẩu hoặc khóa SSH. Thêm kết nối trong ConnectBot, xác minh khóa máy chủ rồi đăng nhập để mở trình dòng lệnh.

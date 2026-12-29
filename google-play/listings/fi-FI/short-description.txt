@@ -1,0 +1,1 @@
+Käytä palvelimia liikkeellä avoimen lähdekoodin SSH- ja Mosh-päätteellä.

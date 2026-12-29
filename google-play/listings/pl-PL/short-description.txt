@@ -1,0 +1,1 @@
+Korzystaj z serwerów w podróży dzięki terminalowi SSH i Mosh z otwartym kodem.

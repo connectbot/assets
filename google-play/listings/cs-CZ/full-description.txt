@@ -1,0 +1,28 @@
+Vezměte si vzdálený terminál s sebou. ConnectBot umožňuje přístup z Androidu k linuxovým serverům, Raspberry Pi a vzdáleným vývojovým počítačům přes SSH nebo Mosh.
+
+Na kompatibilních zařízeních a serverech podporuje ConnectBot hybridní postkvantové SSH s výměnou klíčů ML-KEM-768/X25519 nebo SNTRUP761/X25519 a klíči ML-DSA-44/Ed25519 pro hostitele i uživatele.
+
+Kontrolujte služby, spouštějte příkazy a používejte nástroje příkazového řádku serveru všude, kde máte připojení. Otevřete více terminálových relací a při práci mezi nimi přepínejte.
+
+PRO MOBILNÍ POUŽITÍ
+
+• S Mosh pokračujte v práci při dočasných výpadcích sítě a přechodu mezi Wi-Fi a mobilními daty. Vzdálený počítač musí mít mosh-server.
+• Kopírujte příkazy a výstup terminálu včetně historie mezi ConnectBotem a dalšími aplikacemi.
+• Používejte vyhrazené ovládací prvky terminálu pro klávesové zkratky.
+• Přizpůsobte si terminál pomocí profilů.
+
+SSH NÁSTROJE PRO VAŠE SERVERY
+
+• Ukládejte připojení k pravidelně používaným serverům.
+• Ověřujte se hesly nebo SSH klíči.
+• Nastavte algoritmy SSH globálně či pro jednotlivé hostitele a zobrazte údaje o spojení
+• Vytvářejte místní a vzdálená přesměrování SSH portů pro přístup k síťovým službám přes SSH.
+• Automatizujte úkoly po přihlášení.
+
+OTEVŘENÝ ZDROJOVÝ KÓD
+
+ConnectBot je open-source aplikace pro Android vyvíjená s příspěvky komunity. Prohlédněte si zdrojový kód, najděte pomoc nebo přispějte na connectbot.org.
+
+ZAČÍNÁME
+
+Potřebujete dostupný server s povoleným SSH, jeho adresu a uživatelské jméno s heslem nebo SSH klíčem. Přidejte připojení v ConnectBotu, ověřte hostitelský klíč serveru a přihlaste se k otevření terminálu.

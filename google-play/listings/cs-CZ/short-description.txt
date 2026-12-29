@@ -1,0 +1,1 @@
+Přistupujte k serverům odkudkoli s open-source terminálem SSH a Mosh.
